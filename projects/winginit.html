@@ -1,43 +1,740 @@
+
 <!DOCTYPE html>
-
 <html lang="en">
-<head>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet"/>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Wingin’It: Time Flies | Emmanuelle Cloutier</title>
-<link href="../style.css" rel="stylesheet"/>
-</head>
-<body>
-<header>
-<nav class="container">
-<a aria-current="page" class="brand" href="../index.html#home">
-     emmanuelle.
-    </a>
-<button aria-expanded="false" aria-label="Toggle navigation" class="menu">
-     ☰
-    </button>
-<div class="navlinks">
-<a href="../index.html#projects">
-      Projects
-     </a>
-<a href="../skills.html">
-      Skills
-     </a>
-<a href="../about.html#about">
-      About
-     </a>
 
-<a href="../index.html#contact">
-      Contact
-     </a>
-</div>
-</nav>
-</header>
-<main id="project-detail"><section class="container section detail"><a class="back-link" href="../index.html#projects">← Back to projects</a><h1>Wingin’It: Time Flies</h1><p class="muted">Gameplay Programmer · Technical Production Support</p><div class="detail-grid"><div class="cover"><span class="placeholder">Wingin’It: Time Flies</span><img alt="" onerror="this.remove()" src="../assets/winginit.png"/></div><div><h2>Project information</h2><dl><dt>Technology</dt><dd>Unreal Engine / Blueprints</dd><dt>Project type</dt><dd>Professional project</dd><dt>Dates</dt><dd>July 1, 2026 – Present</dd><dt>Team</dt><dd>Time Flies Studio · 55 people</dd></dl><a class="btn primary" href="https://www.winginittimeflies.com/" rel="noopener noreferrer" target="_blank">View project ↗</a><p></p></div></div><!-- Add gameplay media and technical contributions here. --></section></main>
-<footer>
-   © Emmanuelle Cloutier · Gameplay Programmer
-  </footer>
-<script>const menu=document.querySelector('.menu'),nav=document.querySelector('.navlinks');menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',open)});</script>
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+    <title>Wingin’It: Time Flies | Emmanuelle Cloutier</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+    <link href="../style.css" rel="stylesheet"/>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="container">
+
+            <a class="brand" href="../index.html#home">
+                emmanuelle.
+            </a>
+
+            <button class="menu"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <div class="navlinks">
+                <a href="../index.html#projects">Projects</a>
+                <a href="../skills.html">Skills</a>
+                <a href="../about.html#about">About</a>
+                <a href="../index.html#contact">Contact</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main id="project-detail">
+
+        <section class="container section detail">
+
+            <a class="back-link" href="../index.html#projects">
+                ← Back to projects
+            </a>
+
+            <h1>Wingin’It: Time Flies</h1>
+
+            <p class="muted">
+                Gameplay Programmer · Technical Production Support
+            </p>
+
+            <!-- Gameplay Carousel & Project Information -->
+            <div class="detail-grid">
+
+                <!-- Gameplay Carousel -->
+                <div class="game-carousel" id="winginit-carousel">
+
+                    <div class="carousel-viewport">
+
+                        <img class="carousel-image"
+                             src="../assets/winginit/withud.png"
+                             alt="Wingin’It gameplay"/>
+
+                        <button class="carousel-arrow carousel-prev"
+                                type="button"
+                                aria-label="Previous image">
+                            &#10094;
+                        </button>
+
+                        <button class="carousel-arrow carousel-next"
+                                type="button"
+                                aria-label="Next image">
+                            &#10095;
+                        </button>
+
+                        <span class="carousel-counter">
+                            1 / 3
+                        </span>
+
+                    </div>
+
+                    <div class="carousel-dots"></div>
+
+                    <button class="carousel-toggle" type="button">
+                        Pause slideshow
+                    </button>
+
+                </div>
+
+                <!-- Project Information -->
+                <div class="project-information">
+
+                    <h2>Project information</h2>
+
+                    <dl>
+                        <dt>Technology</dt>
+                        <dd>Unreal Engine 5.6 / Blueprints</dd>
+
+                        <dt>Project type</dt>
+                        <dd>Professional project</dd>
+
+                        <dt>Dates</dt>
+                        <dd>July 1, 2026 – Present</dd>
+
+                        <dt>Team</dt>
+                        <dd>Time Flies Studio · 55 people</dd>
+
+                         <dt>Genre</dt>
+                        <dd>Cozy · Adventure · 3D Platformer</dd>
+
+                        <dt>Role</dt>
+                        <dd>Gameplay Programmer · Technical Production Support</dd>
+
+                        <dt>Status</dt>
+                        <dd>In development</dd>
+                    </dl>
+
+                    <a class="btn primary"
+                       href="https://www.winginittimeflies.com/"
+                       rel="noopener noreferrer"
+                       target="_blank">
+                        Official website ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- About the Game -->
+            <section class="project-overview">
+
+                <h2>About the game</h2>
+
+                <p class="game-tagline">
+                    Spread your wings, explore a colorful world,
+                    and discover new adventures!
+                </p>
+
+                <p>
+                    Wingin’It: Time Flies is a cozy 3D adventure
+                    game focused on exploration, platforming,
+                    environmental interactions, and narrative-driven
+                    progression.
+                </p>
+
+                <p>
+                    Players take control of a bird, explore
+                    different environments, interact with NPCs,
+                    collect resources, and complete quests while
+                    discovering new movement abilities and
+                    gameplay mechanics.
+                </p>
+
+                <p>
+                    The project is developed by Time Flies Studio,
+                    an international multidisciplinary team of
+                    55 people collaborating across programming,
+                    game design, narrative, art, animation,
+                    UI/UX, and audio.
+                </p>
+
+            </section>
+
+            <!-- My Contributions -->
+            <section class="project-contributions">
+
+                <h2>My contributions</h2>
+
+                <div class="contributions-grid">
+
+                    <!-- Player Character -->
+                    <article class="contribution">
+
+                        <h3>Player Character &amp; 3Cs</h3>
+
+                        <p>
+                            I contribute to the development and
+                            refinement of the player character,
+                            focusing on responsive controls,
+                            movement mechanics, and character
+                            behavior.
+                        </p>
+
+                        <ul>
+                            <li>
+                                Developed and refined ground
+                                movement, sprinting, jumping,
+                                falling, and gliding mechanics.
+                            </li>
+
+                            <li>
+                                Adjusted movement parameters
+                                and airborne behavior to improve
+                                responsiveness and player control.
+                            </li>
+
+                            <li>
+                                Worked on swimming mechanics
+                                and transitions between ground,
+                                air, and water movement.
+                            </li>
+                        </ul>
+
+                    </article>
+
+                    <!-- Animation Programming -->
+                    <article class="contribution">
+
+                        <h3>Animation Programming</h3>
+
+                        <p>
+                            I developed a modular character
+                            animation architecture using
+                            Animation Blueprints, State Machines,
+                            and Blend Spaces.
+                        </p>
+
+                        <ul>
+                            <li>
+                                Created directional locomotion,
+                                sprinting, and flying animation
+                                systems driven by character
+                                velocity and movement direction.
+                            </li>
+
+                            <li>
+                                Developed animation transitions
+                                between locomotion, jumping,
+                                falling, gliding, and swimming states.
+                            </li>
+
+                            <li>
+                                Worked on character recovery
+                                sequences, including fainting,
+                                weakened states, and waking up.
+                            </li>
+                        </ul>
+
+                    </article>
+
+                    <!-- Interaction System -->
+                    <article class="contribution">
+
+                        <h3>Modular Interaction Architecture</h3>
+
+                        <p>
+                            I designed and implemented a reusable,
+                            component-based interaction system
+                            that separates player input from
+                            object-specific gameplay behavior.
+                        </p>
+
+                        <ul>
+                            <li>
+                                Developed a reusable Interaction
+                                Component and an inherited
+                                interactable actor architecture.
+                            </li>
+
+                            <li>
+                                Implemented proximity-based
+                                detection using Sphere Collision
+                                and Enhanced Input.
+                            </li>
+
+                            <li>
+                                Created shared foundations for
+                                NPCs, collectibles, and quest items,
+                                with support for future interaction
+                                types.
+                            </li>
+                        </ul>
+
+                    </article>
+
+                    <!-- Environmental Mechanics -->
+                    <article class="contribution">
+
+                        <h3>Environmental Gameplay Mechanics</h3>
+
+                        <p>
+                            I developed reusable environmental
+                            gameplay systems designed to support
+                            exploration and platforming challenges
+                            while providing flexibility to level
+                            designers.
+                        </p>
+
+                        <ul>
+                            <li>
+                                Implemented configurable wind
+                                zones that apply directional
+                                impulses to the player.
+                            </li>
+
+                            <li>
+                                Developed reusable bounce pads
+                                using collision detection and
+                                upward launch forces.
+                            </li>
+
+                            <li>
+                                Prototyped push-and-pull mechanics
+                                for interactive environmental
+                                objects.
+                            </li>
+                        </ul>
+
+                    </article>
+
+                    <!-- Respawn & Progression -->
+                    <article class="contribution">
+
+                        <h3>Respawn &amp; Progression Systems</h3>
+
+                        <p>
+                            I worked on gameplay systems supporting
+                            player recovery, quest interactions,
+                            and structured game progression.
+                        </p>
+
+                        <ul>
+                            <li>
+                                Implemented an automatic
+                                out-of-bounds respawn system
+                                using world boundary detection.
+                            </li>
+
+                            <li>
+                                Developed a distance-based
+                                algorithm that selects the nearest
+                                available respawn point.
+                            </li>
+
+                            <li>
+                                Worked on the architecture of a
+                                centralized Quest Manager, including
+                                quest structures, objectives,
+                                and tutorial progression.
+                            </li>
+                        </ul>
+
+                    </article>
+
+                    <!-- Technical Production -->
+                    <article class="contribution">
+
+                        <h3>Technical Production &amp; Collaboration</h3>
+
+                        <p>
+                            Alongside gameplay programming,
+                            I contribute to technical production
+                            and cross-department collaboration
+                            within a large international team.
+                        </p>
+
+                        <ul>
+                            <li>
+                                Collaborate with game design,
+                                narrative, animation, UI/UX,
+                                and programming departments to
+                                align gameplay requirements.
+                            </li>
+
+                            <li>
+                                Support sprint planning,
+                                feature coordination, technical
+                                discussions, and production
+                                priorities.
+                            </li>
+
+                            <li>
+                                Produce technical documentation,
+                                investigate integration issues,
+                                and communicate implementation
+                                requirements across departments.
+                            </li>
+                        </ul>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        © Emmanuelle Cloutier · Gameplay Programmer
+    </footer>
+
+    <script>
+
+        // =========================================
+        // Navigation
+        // =========================================
+
+        const menu = document.querySelector('.menu');
+        const nav = document.querySelector('.navlinks');
+
+        menu.addEventListener('click', () => {
+
+            const open = nav.classList.toggle('open');
+
+            menu.setAttribute('aria-expanded', open);
+
+        });
+
+
+        // =========================================
+        // Gameplay Carousel
+        // =========================================
+
+        const carousel =
+            document.querySelector('#winginit-carousel');
+
+        const carouselImage =
+            carousel.querySelector('.carousel-image');
+
+        const dotsContainer =
+            carousel.querySelector('.carousel-dots');
+
+        const counter =
+            carousel.querySelector('.carousel-counter');
+
+        const toggleButton =
+            carousel.querySelector('.carousel-toggle');
+
+        const prevButton =
+            carousel.querySelector('.carousel-prev');
+
+        const nextButton =
+            carousel.querySelector('.carousel-next');
+
+
+        // =========================================
+        // Gameplay Images
+        // =========================================
+
+        const imageFolder = '../assets/winginit/';
+
+        const imageNames = [
+            'withud.png',
+            'witpause.png',
+            'witQuestUI.png'
+        ];
+
+        const imagePaths = imageNames.map(
+            name => imageFolder + name
+        );
+
+        let images = [];
+        let currentIndex = 0;
+        let timer = null;
+        let hovering = false;
+
+        let paused = window.matchMedia(
+            '(prefers-reduced-motion: reduce)'
+        ).matches;
+
+
+        // =========================================
+        // Load Images
+        // =========================================
+
+        function loadImage(src) {
+
+            return new Promise(resolve => {
+
+                const img = new Image();
+
+                img.onload = () => resolve(src);
+
+                img.onerror = () => {
+
+                    console.warn('Image not found:', src);
+
+                    resolve(null);
+
+                };
+
+                img.src = src;
+
+            });
+
+        }
+
+
+        // =========================================
+        // Display Current Image
+        // =========================================
+
+        function showImage(index) {
+
+            if (!images.length) return;
+
+            currentIndex =
+                (index + images.length) % images.length;
+
+            carouselImage.src = images[currentIndex];
+
+            const imageName = images[currentIndex]
+                .split('/')
+                .pop()
+                .replace('.png', '');
+
+            carouselImage.alt =
+                `Wingin’It: Time Flies - ${imageName}`;
+
+            counter.textContent =
+                `${currentIndex + 1} / ${images.length}`;
+
+            dotsContainer.querySelectorAll('button')
+                .forEach((dot, i) => {
+
+                    dot.classList.toggle(
+                        'active',
+                        i === currentIndex
+                    );
+
+                    dot.setAttribute(
+                        'aria-pressed',
+                        i === currentIndex
+                    );
+
+                });
+
+        }
+
+
+        // =========================================
+        // Automatic Slideshow
+        // =========================================
+
+        function stopRotation() {
+
+            clearInterval(timer);
+
+            timer = null;
+
+        }
+
+        function startRotation() {
+
+            stopRotation();
+
+            if (!paused && !hovering && images.length > 1) {
+
+                timer = setInterval(() => {
+
+                    showImage(currentIndex + 1);
+
+                }, 4000);
+
+            }
+
+        }
+
+        function updateToggle() {
+
+            toggleButton.textContent = paused
+                ? 'Play slideshow'
+                : 'Pause slideshow';
+
+        }
+
+
+        // =========================================
+        // Previous & Next Buttons
+        // =========================================
+
+        prevButton.addEventListener('click', () => {
+
+            showImage(currentIndex - 1);
+
+            startRotation();
+
+        });
+
+        nextButton.addEventListener('click', () => {
+
+            showImage(currentIndex + 1);
+
+            startRotation();
+
+        });
+
+
+        // =========================================
+        // Pause & Play
+        // =========================================
+
+        toggleButton.addEventListener('click', () => {
+
+            paused = !paused;
+
+            updateToggle();
+
+            startRotation();
+
+        });
+
+
+        // =========================================
+        // Mouse Hover
+        // =========================================
+
+        carousel.addEventListener('mouseenter', () => {
+
+            hovering = true;
+
+            stopRotation();
+
+        });
+
+        carousel.addEventListener('mouseleave', () => {
+
+            hovering = false;
+
+            startRotation();
+
+        });
+
+
+        // =========================================
+        // Keyboard Navigation
+        // =========================================
+
+        carousel.addEventListener('keydown', event => {
+
+            if (event.key === 'ArrowLeft') {
+
+                event.preventDefault();
+
+                showImage(currentIndex - 1);
+
+                startRotation();
+
+            }
+
+            if (event.key === 'ArrowRight') {
+
+                event.preventDefault();
+
+                showImage(currentIndex + 1);
+
+                startRotation();
+
+            }
+
+        });
+
+
+        // =========================================
+        // Initialize Carousel
+        // =========================================
+
+        async function initializeCarousel() {
+
+            const loadedImages = await Promise.all(
+                imagePaths.map(loadImage)
+            );
+
+            images = loadedImages.filter(Boolean);
+
+
+            // Fallback image
+
+            if (!images.length) {
+
+                carouselImage.src = '../assets/winginit.png';
+
+                prevButton.hidden = true;
+                nextButton.hidden = true;
+                toggleButton.hidden = true;
+                counter.hidden = true;
+                dotsContainer.hidden = true;
+
+                return;
+
+            }
+
+
+            // Create navigation dots
+
+            images.forEach((src, index) => {
+
+                const dot = document.createElement('button');
+
+                dot.type = 'button';
+
+                dot.setAttribute(
+                    'aria-label',
+                    `Show image ${index + 1}`
+                );
+
+                dot.addEventListener('click', () => {
+
+                    showImage(index);
+
+                    startRotation();
+
+                });
+
+                dotsContainer.appendChild(dot);
+
+            });
+
+
+            // Hide controls if only one image is available
+
+            if (images.length === 1) {
+
+                prevButton.hidden = true;
+                nextButton.hidden = true;
+                toggleButton.hidden = true;
+                dotsContainer.hidden = true;
+
+            }
+
+            showImage(0);
+
+            updateToggle();
+
+            startRotation();
+
+        }
+
+        initializeCarousel();
+
+    </script>
+
 </body>
 </html>
