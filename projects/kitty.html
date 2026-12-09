@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+    <title>Kitty Cat Cat | Emmanuelle Cloutier</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+    <link href="../style.css" rel="stylesheet"/>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="container">
+
+            <a class="brand" href="../index.html#home">
+                emmanuelle.
+            </a>
+
+            <button class="menu"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <div class="navlinks">
+                <a href="../index.html#projects">Projects</a>
+                <a href="../skills.html">Skills</a>
+                <a href="../about.html#about">About</a>
+                <a href="../index.html#contact">Contact</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main id="project-detail">
+
+        <section class="container section detail">
+
+            <a class="back-link" href="../index.html#projects">
+                ← Back to projects
+            </a>
+
+            <h1>Kitty Cat Cat</h1>
+
+            <p class="muted">
+                Generalist Programmer
+            </p>
+
+            <!-- Gameplay Image & Project Information -->
+            <div class="detail-grid">
+
+                <div class="cover">
+
+                    <span class="placeholder">
+                        Kitty Cat Cat
+                    </span>
+
+                    <img src="../assets/kittycatcat/gameplay.png"
+                         alt="Kitty Cat Cat gameplay"
+                         onerror="this.remove()"/>
+
+                </div>
+
+                <div class="project-information">
+
+                    <h2>Project information</h2>
+
+                    <dl>
+                        <dt>Technology</dt>
+                        <dd>Godot / C# / 2D</dd>
+
+                        <dt>Project type</dt>
+                        <dd>Personal project</dd>
+
+                        <dt>Dates</dt>
+                        <dd>March 7 – 14, 2025</dd>
+
+                        <dt>Team</dt>
+                        <dd>Solo project</dd>
+
+                         <dt>Genre</dt>
+                         <dd>Arcade · Top-down · Survival</dd>
+
+                        <dt>Role</dt>
+                        <dd>Generalist Programmer</dd>
+                    </dl>
+
+                    <a class="btn primary"
+                       href="https://larebelleuse55.itch.io/kittycatcat"
+                       rel="noopener noreferrer"
+                       target="_blank">
+                        View on Itch.io ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- About the Game -->
+            <section class="project-overview">
+
+                <h2>About the game</h2>
+
+                <p class="game-tagline">
+                    Dodge enemy cats, catch mice, throw hearts,
+                    and increase your score!
+                </p>
+
+                <p>
+                    Kitty Cat Cat is a 2D top-down arcade game
+                    developed as a solo personal project using
+                    Godot and C#.
+                </p>
+
+                <p>
+                    The player controls a cat and must avoid
+                    enemies, destroy yarn balls, and catch mice
+                    to earn points while managing their remaining
+                    lives.
+                </p>
+
+            </section>
+
+            <!-- My Contributions -->
+            <section class="project-contributions">
+
+                <h2>My contributions</h2>
+
+                <div class="contributions-grid">
+
+                    <article class="contribution">
+
+                        <h3>Player Movement &amp; Combat</h3>
+
+                        <p>
+                            I implemented four-directional player
+                            movement to create a classic top-down
+                            gameplay experience. I also developed
+                            heart-throwing mechanics and player
+                            interactions with enemy cats, yarn balls,
+                            and mice.
+                        </p>
+
+                    </article>
+
+                    <article class="contribution">
+
+                        <h3>Randomized Spawning System</h3>
+
+                        <p>
+                            I developed a shared spawning algorithm
+                            for enemy cats, yarn balls, and mice.
+                            The system randomly distributes these
+                            entities throughout the map, creating
+                            variety between gameplay sessions.
+                        </p>
+
+                    </article>
+
+                    <article class="contribution">
+
+                        <h3>Enemy AI &amp; Movement Behaviors</h3>
+
+                        <p>
+                            I implemented distinct movement
+                            behaviors for different entities.
+                            Enemy cats actively chase the player
+                            until defeated, while mice roam
+                            randomly and are eliminated when
+                            touched by the player.
+                        </p>
+
+                    </article>
+
+                    <article class="contribution">
+
+                        <h3>Health, Score &amp; Timer Systems</h3>
+
+                        <p>
+                            I implemented the player's life system,
+                            gameplay timer, and dynamic scoring
+                            system. Players lose lives when
+                            encountering enemy cats and earn points
+                            by destroying yarn balls or catching
+                            mice. These values are displayed
+                            through the in-game HUD.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        © Emmanuelle Cloutier · Gameplay Programmer
+    </footer>
+
+    <script>
+
+        const menu = document.querySelector('.menu');
+        const nav = document.querySelector('.navlinks');
+
+        menu.addEventListener('click', () => {
+
+            const open = nav.classList.toggle('open');
+
+            menu.setAttribute('aria-expanded', open);
+
+        });
+
+    </script>
+
+</body>
+</html>

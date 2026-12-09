@@ -1,0 +1,573 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+    <title>Chicken Run | Emmanuelle Cloutier</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+    <link href="../style.css" rel="stylesheet"/>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="container">
+
+            <a class="brand" href="../index.html#home">
+                emmanuelle.
+            </a>
+
+            <button class="menu"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <div class="navlinks">
+                <a href="../index.html#projects">Projects</a>
+                <a href="../skills.html">Skills</a>
+                <a href="../about.html#about">About</a>
+                <a href="../index.html#contact">Contact</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main id="project-detail">
+
+        <section class="container section detail">
+
+            <a class="back-link" href="../index.html#projects">
+                ← Back to projects
+            </a>
+
+            <h1>Chicken Run</h1>
+
+            <p class="muted">
+                Generalist Programmer
+            </p>
+
+            <!-- Gameplay Carousel & Project Information -->
+            <div class="detail-grid">
+
+                <!-- Gameplay Carousel -->
+                <div class="game-carousel" id="chicken-carousel">
+
+                    <div class="carousel-viewport">
+
+                        <img class="carousel-image"
+                             src="../assets/chickenrun/gameplay.png"
+                             alt="Chicken Run gameplay"/>
+
+                        <button class="carousel-arrow carousel-prev"
+                                type="button"
+                                aria-label="Previous image">
+                            &#10094;
+                        </button>
+
+                        <button class="carousel-arrow carousel-next"
+                                type="button"
+                                aria-label="Next image">
+                            &#10095;
+                        </button>
+
+                        <span class="carousel-counter">
+                            1 / 2
+                        </span>
+
+                    </div>
+
+                    <div class="carousel-dots"></div>
+
+                    <button class="carousel-toggle" type="button">
+                        Pause slideshow
+                    </button>
+
+                </div>
+
+                <!-- Project Information -->
+                <div class="project-information">
+
+                    <h2>Project information</h2>
+
+                    <dl>
+                        <dt>Technology</dt>
+                        <dd>Unreal Engine / C++</dd>
+
+                        <dt>Project type</dt>
+                        <dd>
+                            Academic project · Game Prototyping (Bachelor's)
+                        </dd>
+
+                        <dt>Dates</dt>
+                        <dd>January 8 – February 18, 2025</dd>
+
+                        <dt>Team</dt>
+                        <dd>2 people</dd>
+
+                        <dt>Institution</dt>
+                        <dd>Université du Québec à Chicoutimi</dd>
+
+                         <dt>Genre</dt>
+                         <dd>Arcade · Catching Game · Time Attack</dd>
+
+                        <dt>Role</dt>
+                        <dd>Generalist Programmer</dd>
+                    </dl>
+
+                    <a class="btn primary"
+                       href="https://larebelleuse55.itch.io/chickenrun"
+                       rel="noopener noreferrer"
+                       target="_blank">
+                        View on Itch.io ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- About the Game -->
+            <section class="project-overview">
+
+                <h2>About the game</h2>
+
+                <p class="game-tagline">
+                    Run through a colorful environment
+                    and keep an eye on the clock!
+                </p>
+
+                <p>
+                    Chicken Run is a 3D game prototype
+                    featuring chickens, a time-based challenge
+                    and a colorful outdoor environment.
+                </p>
+
+                <p>
+                    The project was developed as part of the
+                    Game Prototyping course at the Université
+                    du Québec à Chicoutimi, in collaboration
+                    with another student.
+                </p>
+
+            </section>
+
+           
+<!-- My Contributions -->
+<section class="project-contributions">
+
+    <h2>My contributions</h2>
+
+    <div class="contributions-grid">
+
+        <article class="contribution">
+            <h3>AI &amp; Environment Query System (EQS)</h3>
+            <p>
+                I implemented the chickens' AI using Unreal
+                Engine's Environment Query System (EQS),
+                allowing them to roam freely throughout
+                the environment and flee from the player
+                when detected.
+            </p>
+        </article>
+
+        <article class="contribution">
+            <h3>Behavior Trees &amp; AI Perception</h3>
+            <p>
+                I developed a Behavior Tree to manage
+                chicken behaviors and integrated the AI
+                Perception system to detect the player
+                and dynamically transition between
+                roaming and fleeing states.
+            </p>
+        </article>
+
+        <article class="contribution">
+            <h3>Player Interaction &amp; Scoring System</h3>
+            <p>
+                I implemented the interaction between
+                the player and the chickens. Whenever
+                the player touches a chicken, a point
+                is added to their score through the
+                PlayerState, with the updated score
+                displayed on the HUD.
+            </p>
+        </article>
+
+    </div>
+
+</section>
+
+
+            <!-- Teammates -->
+            <section class="project-team">
+
+                <h2>Teammates</h2>
+
+                <ul class="team-list">
+                    <li>Phillipe Caron - Bouchard</li>
+                </ul>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        © Emmanuelle Cloutier · Gameplay Programmer
+    </footer>
+
+    <script>
+
+        // =========================================
+        // Navigation
+        // =========================================
+
+        const menu = document.querySelector('.menu');
+        const nav = document.querySelector('.navlinks');
+
+        menu.addEventListener('click', () => {
+
+            const open = nav.classList.toggle('open');
+
+            menu.setAttribute('aria-expanded', open);
+
+        });
+
+
+        // =========================================
+        // Gameplay Carousel
+        // =========================================
+
+        const carousel =
+            document.querySelector('#chicken-carousel');
+
+        const carouselImage =
+            carousel.querySelector('.carousel-image');
+
+        const dotsContainer =
+            carousel.querySelector('.carousel-dots');
+
+        const counter =
+            carousel.querySelector('.carousel-counter');
+
+        const toggleButton =
+            carousel.querySelector('.carousel-toggle');
+
+        const prevButton =
+            carousel.querySelector('.carousel-prev');
+
+        const nextButton =
+            carousel.querySelector('.carousel-next');
+
+
+        // =========================================
+        // Gameplay Images
+        // =========================================
+
+        const imageFolder = '../assets/chickenrun/';
+
+        const imageNames = [
+            'gameplay.png',
+            'modelmap.png'
+        ];
+
+        const imagePaths = imageNames.map(
+            name => imageFolder + name
+        );
+
+        let images = [];
+        let currentIndex = 0;
+        let timer = null;
+        let hovering = false;
+
+        let paused = window.matchMedia(
+            '(prefers-reduced-motion: reduce)'
+        ).matches;
+
+
+        // =========================================
+        // Load Images
+        // =========================================
+
+        function loadImage(src) {
+
+            return new Promise(resolve => {
+
+                const img = new Image();
+
+                img.onload = () => resolve(src);
+
+                img.onerror = () => {
+
+                    console.warn('Image not found:', src);
+
+                    resolve(null);
+
+                };
+
+                img.src = src;
+
+            });
+
+        }
+
+
+        // =========================================
+        // Display Current Image
+        // =========================================
+
+        function showImage(index) {
+
+            if (!images.length) return;
+
+            currentIndex =
+                (index + images.length) % images.length;
+
+            carouselImage.src = images[currentIndex];
+
+            const imageName = images[currentIndex]
+                .split('/')
+                .pop()
+                .replace('.png', '');
+
+            carouselImage.alt =
+                `Chicken Run - ${imageName}`;
+
+            counter.textContent =
+                `${currentIndex + 1} / ${images.length}`;
+
+            dotsContainer.querySelectorAll('button')
+                .forEach((dot, i) => {
+
+                    dot.classList.toggle(
+                        'active',
+                        i === currentIndex
+                    );
+
+                    dot.setAttribute(
+                        'aria-pressed',
+                        i === currentIndex
+                    );
+
+                });
+
+        }
+
+
+        // =========================================
+        // Automatic Slideshow
+        // =========================================
+
+        function stopRotation() {
+
+            clearInterval(timer);
+
+            timer = null;
+
+        }
+
+
+        function startRotation() {
+
+            stopRotation();
+
+            if (!paused && !hovering && images.length > 1) {
+
+                timer = setInterval(() => {
+
+                    showImage(currentIndex + 1);
+
+                }, 4000);
+
+            }
+
+        }
+
+
+        function updateToggle() {
+
+            toggleButton.textContent = paused
+                ? 'Play slideshow'
+                : 'Pause slideshow';
+
+        }
+
+
+        // =========================================
+        // Previous & Next Buttons
+        // =========================================
+
+        prevButton.addEventListener('click', () => {
+
+            showImage(currentIndex - 1);
+
+            startRotation();
+
+        });
+
+
+        nextButton.addEventListener('click', () => {
+
+            showImage(currentIndex + 1);
+
+            startRotation();
+
+        });
+
+
+        // =========================================
+        // Pause & Play
+        // =========================================
+
+        toggleButton.addEventListener('click', () => {
+
+            paused = !paused;
+
+            updateToggle();
+
+            startRotation();
+
+        });
+
+
+        // =========================================
+        // Mouse Hover
+        // =========================================
+
+        carousel.addEventListener('mouseenter', () => {
+
+            hovering = true;
+
+            stopRotation();
+
+        });
+
+
+        carousel.addEventListener('mouseleave', () => {
+
+            hovering = false;
+
+            startRotation();
+
+        });
+
+
+        // =========================================
+        // Keyboard Navigation
+        // =========================================
+
+        carousel.addEventListener('keydown', event => {
+
+            if (event.key === 'ArrowLeft') {
+
+                event.preventDefault();
+
+                showImage(currentIndex - 1);
+
+                startRotation();
+
+            }
+
+            if (event.key === 'ArrowRight') {
+
+                event.preventDefault();
+
+                showImage(currentIndex + 1);
+
+                startRotation();
+
+            }
+
+        });
+
+
+        // =========================================
+        // Initialize Carousel
+        // =========================================
+
+        async function initializeCarousel() {
+
+            const loadedImages = await Promise.all(
+                imagePaths.map(loadImage)
+            );
+
+            images = loadedImages.filter(Boolean);
+
+
+            // Fallback image
+
+            if (!images.length) {
+
+                carouselImage.src = '../assets/chicken.png';
+
+                prevButton.hidden = true;
+                nextButton.hidden = true;
+                toggleButton.hidden = true;
+                counter.hidden = true;
+                dotsContainer.hidden = true;
+
+                return;
+
+            }
+
+
+            // Create navigation dots
+
+            images.forEach((src, index) => {
+
+                const dot = document.createElement('button');
+
+                dot.type = 'button';
+
+                dot.setAttribute(
+                    'aria-label',
+                    `Show image ${index + 1}`
+                );
+
+                dot.addEventListener('click', () => {
+
+                    showImage(index);
+
+                    startRotation();
+
+                });
+
+                dotsContainer.appendChild(dot);
+
+            });
+
+
+            // Hide controls if only one image is available
+
+            if (images.length === 1) {
+
+                prevButton.hidden = true;
+                nextButton.hidden = true;
+                toggleButton.hidden = true;
+                dotsContainer.hidden = true;
+
+            }
+
+
+            showImage(0);
+
+            updateToggle();
+
+            startRotation();
+
+        }
+
+
+        initializeCarousel();
+
+    </script>
+
+</body>
+</html>

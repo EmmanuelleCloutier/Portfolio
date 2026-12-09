@@ -1,0 +1,658 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+    <title>Manatide | Emmanuelle Cloutier</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+    <link href="../style.css" rel="stylesheet"/>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="container">
+
+            <a class="brand" href="../index.html#home">
+                emmanuelle.
+            </a>
+
+            <button class="menu"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <div class="navlinks">
+                <a href="../index.html#projects">Projects</a>
+                <a href="../skills.html">Skills</a>
+                <a href="../about.html#about">About</a>
+                <a href="../index.html#contact">Contact</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main id="project-detail">
+
+        <section class="container section detail">
+
+            <a class="back-link" href="../index.html#projects">
+                ← Back to projects
+            </a>
+
+            <h1>Manatide</h1>
+
+            <p class="muted">
+                Generalist Programmer
+            </p>
+
+            <!-- Gameplay Carousel & Project Information -->
+            <div class="detail-grid">
+
+                <!-- Gameplay Carousel -->
+                <div class="game-carousel" id="manatide-carousel">
+
+                    <div class="carousel-viewport">
+
+                        <img class="carousel-image"
+                             src="../assets/manatide/level1.png"
+                             alt="Manatide gameplay"/>
+
+                        <button class="carousel-arrow carousel-prev"
+                                type="button"
+                                aria-label="Previous image">
+                            &#10094;
+                        </button>
+
+                        <button class="carousel-arrow carousel-next"
+                                type="button"
+                                aria-label="Next image">
+                            &#10095;
+                        </button>
+
+                        <span class="carousel-counter">
+                            1 / 8
+                        </span>
+
+                    </div>
+
+                    <div class="carousel-dots"></div>
+
+                    <button class="carousel-toggle" type="button">
+                        Pause slideshow
+                    </button>
+
+                </div>
+
+                <!-- Project Information -->
+                <div class="project-information">
+
+                    <h2>Project information</h2>
+
+                    <dl>
+                        <dt>Technology</dt>
+                        <dd>Unity / C# / 2D</dd>
+
+                        <dt>Project type</dt>
+                        <dd>Personal project</dd>
+
+                        <dt>Dates</dt>
+                        <dd>May 13 – June 2025</dd>
+
+                        <dt>Team</dt>
+                        <dd>Solo project</dd>
+
+                         <dt>Genre</dt>
+                         <dd>Cozy · Management · Simulation</dd>
+
+                        <dt>Role</dt>
+                        <dd>Generalist Programmer</dd>
+                    </dl>
+
+                    <a class="btn primary"
+                       href="https://larebelleuse55.itch.io/manatide"
+                       rel="noopener noreferrer"
+                       target="_blank">
+                        View on Itch.io ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- About the Game -->
+            <section class="project-overview">
+
+                <h2>About the game</h2>
+
+                <p class="game-tagline">
+                    Collect, feed, and breed adorable manatees
+                    while discovering colorful underwater biomes.
+                </p>
+
+                <p>
+                    Manatide is a cozy 2D management and
+                    collection game developed as a solo
+                    personal project using Unity and C#.
+                </p>
+
+                <p>
+                    Players manage their own collection of
+                    manatees, generate currency, purchase food,
+                    discover new biomes, and interact with their
+                    manatees to help them grow and progress.
+                </p>
+
+                <p>
+                    The project focuses on entity management,
+                    resource systems, player progression,
+                    data persistence, and UI-driven gameplay.
+                </p>
+
+            </section>
+
+            <!-- My Contributions -->
+            <section class="project-contributions">
+
+                <h2>My contributions</h2>
+
+                <div class="contributions-grid">
+
+                    <!-- Manatee Movement -->
+                    <article class="contribution">
+
+                        <h3>Manatee Behavior &amp; Movement</h3>
+
+                        <p>
+                            I implemented autonomous movement
+                            behaviors for the manatees, allowing
+                            them to move independently throughout
+                            their underwater environment.
+                            This system creates a lively
+                            environment without requiring
+                            constant player interaction.
+                        </p>
+
+                    </article>
+
+                    <!-- Manatee Generation -->
+                    <article class="contribution">
+
+                        <h3>Manatee Generation &amp; Initialization</h3>
+
+                        <p>
+                            I developed a system responsible for
+                            spawning and initializing manatees
+                            according to the currently selected
+                            biome. Each manatee is assigned a
+                            randomly generated name, allowing
+                            players to identify individual
+                            manatees within their collection.
+                        </p>
+
+                    </article>
+
+                    <!-- Feeding and Progression -->
+                    <article class="contribution">
+
+                        <h3>Feeding &amp; Progression System</h3>
+
+                        <p>
+                            I implemented a feeding system that
+                            allows players to interact with
+                            individual manatees and increase
+                            their level through feeding.
+                            I also developed the interface
+                            interactions required to access
+                            manatee information, feed them,
+                            or remove them from the collection.
+                        </p>
+
+                    </article>
+
+                    <!-- Economy -->
+                    <article class="contribution">
+
+                        <h3>Economy &amp; Resource Management</h3>
+
+                        <p>
+                            I developed a currency generation
+                            system in which manatees produce
+                            coins that contribute to the
+                            player's resources. I also worked
+                            on managing food and currency
+                            interactions through the user
+                            interface, supporting the game's
+                            purchasing and progression systems.
+                        </p>
+
+                    </article>
+
+                    <!-- UI and Shops -->
+                    <article class="contribution">
+
+                        <h3>UI &amp; Shop Systems</h3>
+
+                        <p>
+                            I implemented user interface
+                            interactions for the different
+                            shop screens, allowing players
+                            to purchase manatees, food,
+                            and additional biomes.
+                            I also handled clickable resources,
+                            information panels, and contextual
+                            feedback for player actions.
+                        </p>
+
+                    </article>
+
+                    <!-- Biomes and Persistence -->
+                    <article class="contribution">
+
+                        <h3>Biome Management &amp; Data Persistence</h3>
+
+                        <p>
+                            I developed the logic responsible
+                            for managing manatees across
+                            multiple biomes. This included
+                            handling transfers between biomes
+                            and implementing save and load
+                            logic to preserve manatee data
+                            and ensure that each manatee
+                            appears in its assigned environment.
+                        </p>
+
+                    </article>
+
+                    <!-- Breeding -->
+                    <article class="contribution">
+
+                        <h3>Breeding System</h3>
+
+                        <p>
+                            I implemented the player
+                            interactions and selection logic
+                            for the breeding center.
+                            The system requires players to
+                            select two manatees before
+                            confirming a breeding action,
+                            ensuring that the required
+                            selection conditions are met.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        © Emmanuelle Cloutier · Gameplay Programmer
+    </footer>
+
+    <script>
+
+        // =========================================
+        // Navigation
+        // =========================================
+
+        const menu = document.querySelector('.menu');
+        const nav = document.querySelector('.navlinks');
+
+        menu.addEventListener('click', () => {
+
+            const open = nav.classList.toggle('open');
+
+            menu.setAttribute('aria-expanded', open);
+
+        });
+
+
+        // =========================================
+        // Gameplay Carousel
+        // =========================================
+
+        const carousel =
+            document.querySelector('#manatide-carousel');
+
+        const carouselImage =
+            carousel.querySelector('.carousel-image');
+
+        const dotsContainer =
+            carousel.querySelector('.carousel-dots');
+
+        const counter =
+            carousel.querySelector('.carousel-counter');
+
+        const toggleButton =
+            carousel.querySelector('.carousel-toggle');
+
+        const prevButton =
+            carousel.querySelector('.carousel-prev');
+
+        const nextButton =
+            carousel.querySelector('.carousel-next');
+
+
+        // =========================================
+        // Gameplay Images
+        // =========================================
+
+        const imageFolder = '../assets/manatide/';
+
+        const imageNames = [
+            'level1.png',
+            'manateeinformation.png',
+            'shop.png',
+            'shopfood.png',
+            'biome.png',
+            'level2.png',
+            'breeding.png',
+            'level3.png'
+        ];
+
+        const imagePaths = imageNames.map(
+            name => imageFolder + name
+        );
+
+        let images = [];
+        let currentIndex = 0;
+        let timer = null;
+        let hovering = false;
+
+        let paused = window.matchMedia(
+            '(prefers-reduced-motion: reduce)'
+        ).matches;
+
+
+        // =========================================
+        // Load Images
+        // =========================================
+
+        function loadImage(src) {
+
+            return new Promise(resolve => {
+
+                const img = new Image();
+
+                img.onload = () => resolve(src);
+
+                img.onerror = () => {
+
+                    console.warn('Image not found:', src);
+
+                    resolve(null);
+
+                };
+
+                img.src = src;
+
+            });
+
+        }
+
+
+        // =========================================
+        // Display Current Image
+        // =========================================
+
+        function showImage(index) {
+
+            if (!images.length) return;
+
+            currentIndex =
+                (index + images.length) % images.length;
+
+            carouselImage.src = images[currentIndex];
+
+            const imageName = images[currentIndex]
+                .split('/')
+                .pop()
+                .replace('.png', '');
+
+            carouselImage.alt =
+                `Manatide - ${imageName}`;
+
+            counter.textContent =
+                `${currentIndex + 1} / ${images.length}`;
+
+            dotsContainer.querySelectorAll('button')
+                .forEach((dot, i) => {
+
+                    dot.classList.toggle(
+                        'active',
+                        i === currentIndex
+                    );
+
+                    dot.setAttribute(
+                        'aria-pressed',
+                        i === currentIndex
+                    );
+
+                });
+
+        }
+
+
+        // =========================================
+        // Automatic Slideshow
+        // =========================================
+
+        function stopRotation() {
+
+            clearInterval(timer);
+
+            timer = null;
+
+        }
+
+
+        function startRotation() {
+
+            stopRotation();
+
+            if (!paused && !hovering && images.length > 1) {
+
+                timer = setInterval(() => {
+
+                    showImage(currentIndex + 1);
+
+                }, 4000);
+
+            }
+
+        }
+
+
+        function updateToggle() {
+
+            toggleButton.textContent = paused
+                ? 'Play slideshow'
+                : 'Pause slideshow';
+
+        }
+
+
+        // =========================================
+        // Previous & Next Buttons
+        // =========================================
+
+        prevButton.addEventListener('click', () => {
+
+            showImage(currentIndex - 1);
+
+            startRotation();
+
+        });
+
+
+        nextButton.addEventListener('click', () => {
+
+            showImage(currentIndex + 1);
+
+            startRotation();
+
+        });
+
+
+        // =========================================
+        // Pause & Play
+        // =========================================
+
+        toggleButton.addEventListener('click', () => {
+
+            paused = !paused;
+
+            updateToggle();
+
+            startRotation();
+
+        });
+
+
+        // =========================================
+        // Mouse Hover
+        // =========================================
+
+        carousel.addEventListener('mouseenter', () => {
+
+            hovering = true;
+
+            stopRotation();
+
+        });
+
+
+        carousel.addEventListener('mouseleave', () => {
+
+            hovering = false;
+
+            startRotation();
+
+        });
+
+
+        // =========================================
+        // Keyboard Navigation
+        // =========================================
+
+        carousel.addEventListener('keydown', event => {
+
+            if (event.key === 'ArrowLeft') {
+
+                event.preventDefault();
+
+                showImage(currentIndex - 1);
+
+                startRotation();
+
+            }
+
+            if (event.key === 'ArrowRight') {
+
+                event.preventDefault();
+
+                showImage(currentIndex + 1);
+
+                startRotation();
+
+            }
+
+        });
+
+
+        // =========================================
+        // Initialize Carousel
+        // =========================================
+
+        async function initializeCarousel() {
+
+            const loadedImages = await Promise.all(
+                imagePaths.map(loadImage)
+            );
+
+            images = loadedImages.filter(Boolean);
+
+
+            // Fallback image
+
+            if (!images.length) {
+
+                carouselImage.src =
+                    '../assets/manatide.png';
+
+                prevButton.hidden = true;
+                nextButton.hidden = true;
+                toggleButton.hidden = true;
+                counter.hidden = true;
+                dotsContainer.hidden = true;
+
+                return;
+
+            }
+
+
+            // Create navigation dots
+
+            images.forEach((src, index) => {
+
+                const dot = document.createElement('button');
+
+                dot.type = 'button';
+
+                dot.setAttribute(
+                    'aria-label',
+                    `Show image ${index + 1}`
+                );
+
+                dot.addEventListener('click', () => {
+
+                    showImage(index);
+
+                    startRotation();
+
+                });
+
+                dotsContainer.appendChild(dot);
+
+            });
+
+
+            // Hide controls if only one image is available
+
+            if (images.length === 1) {
+
+                prevButton.hidden = true;
+                nextButton.hidden = true;
+                toggleButton.hidden = true;
+                dotsContainer.hidden = true;
+
+            }
+
+
+            showImage(0);
+
+            updateToggle();
+
+            startRotation();
+
+        }
+
+
+        initializeCarousel();
+
+    </script>
+
+</body>
+</html>

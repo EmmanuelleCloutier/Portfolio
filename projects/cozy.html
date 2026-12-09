@@ -1,0 +1,858 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+    <title>Cozy Chessu | Emmanuelle Cloutier</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+    <link href="../style.css" rel="stylesheet"/>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="container">
+
+            <a class="brand" href="../index.html#home">
+                emmanuelle.
+            </a>
+
+            <button class="menu"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <div class="navlinks">
+                <a href="../index.html#projects">Projects</a>
+                <a href="../skills.html">Skills</a>
+                <a href="../about.html#about">About</a>
+                <a href="../index.html#contact">Contact</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main id="project-detail">
+
+        <section class="container section detail">
+
+            <a class="back-link" href="../index.html#projects">
+                ← Back to projects
+            </a>
+
+            <h1>Cozy Chessu</h1>
+
+            <p class="muted">
+                UI &amp; Gameplay Programmer
+            </p>
+
+            <!-- Gameplay Carousel & Project Information -->
+            <div class="detail-grid">
+
+                <!-- Gameplay Carousel -->
+                <div class="game-carousel" id="cozy-carousel">
+
+                    <div class="carousel-viewport">
+
+                        <img class="carousel-image"
+                             src="../assets/cozychessu/mainmenu.png"
+                             alt="Cozy Chessu main menu"/>
+
+                        <button class="carousel-arrow carousel-prev"
+                                type="button"
+                                aria-label="Previous image">
+                            &#10094;
+                        </button>
+
+                        <button class="carousel-arrow carousel-next"
+                                type="button"
+                                aria-label="Next image">
+                            &#10095;
+                        </button>
+
+                        <span class="carousel-counter">
+                            1 / 18
+                        </span>
+
+                    </div>
+
+                    <div class="carousel-dots"></div>
+
+                    <button class="carousel-toggle" type="button">
+                        Pause slideshow
+                    </button>
+
+                </div>
+
+                <!-- Project Information -->
+                <div class="project-information">
+
+                    <h2>Project information</h2>
+
+                    <dl>
+                        <dt>Technology</dt>
+                        <dd>Unreal Engine / Blueprints</dd>
+
+                        <dt>Project type</dt>
+                        <dd>Professional project</dd>
+
+                        <dt>Dates</dt>
+                        <dd>June 1, 2025 – September 30, 2026</dd>
+
+                        <dt>Team</dt>
+                        <dd>All in Tactic Studio · 60 people</dd>
+
+                        <dt>Genre</dt>
+                        <dd>Cozy · Strategy · Puzzle · Narrative</dd>
+
+                        <dt>Role</dt>
+                        <dd>UI &amp; Gameplay Programmer</dd>
+                    </dl>
+
+                    <a class="btn primary"
+                       href="https://store.steampowered.com/app/5202400/Cozy_Chessu_Demo/"
+                       rel="noopener noreferrer"
+                       target="_blank">
+                        View on Steam ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- About the Game -->
+            <section class="project-overview">
+
+                <h2>About the game</h2>
+
+                <p class="game-tagline">
+                    A cozy experience combining chess,
+                    card-based mechanics and storytelling.
+                </p>
+
+                <p>
+                    Cozy Chessu combines chess-inspired gameplay
+                    with strategic card mechanics, puzzles and
+                    narrative progression. Players explore different
+                    stories, complete challenges and interact with
+                    characters throughout their journey.
+                </p>
+
+            </section>
+
+            <!-- My Contributions -->
+            <section class="project-contributions">
+
+                <h2>My contributions</h2>
+
+                <p class="muted">
+                    UI architecture, gameplay programming,
+                    card systems and narrative integration.
+                </p>
+
+                <div class="contributions-grid">
+
+                    <!-- UI Game Mode -->
+                    <article class="contribution">
+
+                        <h3>UI Game Mode</h3>
+
+                        <p>
+                            Chessu uses two main game modes:
+                            Game Mode for chess gameplay and
+                            UI Game Mode for menus and interface screens.
+                            The UI Game Mode can be accessed from
+                            anywhere in the game, allowing players
+                            to switch between different UI screens.
+                        </p>
+
+                        <p>
+                            These include the Lobby, Deck Inventory,
+                            Settings, Pre-Match, Post-Match,
+                            Story Log and Dialogue.
+                        </p>
+
+                        <p>
+                            Each UI screen is placed in its own
+                            viewport. Instead of constantly removing
+                            and adding UI elements, the player moves
+                            between viewports to access the desired
+                            screen. This approach keeps the UI organized,
+                            simplifies navigation and makes transitions
+                            easier to manage.
+                        </p>
+
+                    </article>
+
+                    <!-- Dialogue -->
+                    <article class="contribution">
+
+                        <h3>Dialogue System</h3>
+
+                        <p>
+                            Each story has its own background image
+                            and dialogue script. The system progresses
+                            through each line, updating the dialogue
+                            box, character portrait and character name
+                            accordingly.
+                        </p>
+
+                        <p>
+                            When the player selects a story, they
+                            are moved to the Dialogue viewport,
+                            where these elements are updated based
+                            on the current dialogue. Once the story
+                            is completed, the player is automatically
+                            returned to the Story Log.
+                        </p>
+
+                        <p>
+                            During development, a temporary story
+                            selection button was used in preparation
+                            for integration with the complete
+                            Narrative System.
+                        </p>
+
+                    </article>
+
+                    <!-- Ability Card Effects -->
+                    <article class="contribution">
+
+                        <h3>Ability Card Effects</h3>
+
+                        <p>
+                            <code>BPAbilityCardEffects</code> is an
+                            extension of <code>BPCardManager</code>
+                            responsible for creating and removing
+                            the visual assets and effects associated
+                            with Ability Cards.
+                        </p>
+
+                        <p>
+                            It can receive instructions from
+                            BPCardManager, the Chessboard or
+                            individual chess pieces.
+                        </p>
+
+                        <p>
+                            For example, it can create visual elements
+                            such as banners or other assets required
+                            by an Ability Card. This keeps the creation
+                            and removal of card-related effects separate
+                            from the main card management logic.
+                        </p>
+
+                    </article>
+
+                    <!-- Temporary Effects -->
+                    <article class="contribution">
+
+                        <h3>Temporary Effects</h3>
+
+                        <p>
+                            Some Ability Cards create effects that
+                            remain active for a specific number of turns.
+                            The affected object, such as the Chessboard
+                            or a chess piece, manages the timer by
+                            binding a delegate to itself.
+                        </p>
+
+                        <p>
+                            Once the timer expires, the delegate calls
+                            <code>BPAbilityCardEffects</code> to remove
+                            the corresponding asset or effect.
+                        </p>
+
+                        <p>
+                            BPAbilityCardEffects then removes the
+                            effect and unbinds the delegate, ensuring
+                            that temporary effects are properly
+                            cleaned up.
+                        </p>
+
+                    </article>
+
+                    <!-- Card Management -->
+                    <article class="contribution">
+
+                        <h3>Card Management</h3>
+
+                        <p>
+                            <code>BPCardManager</code> is responsible
+                            for managing all card-related logic.
+                            When a card is played, it determines
+                            whether it is a Movement Card or an
+                            Ability Card and identifies the specific
+                            card being used.
+                        </p>
+
+                        <p>
+                            BPCardManager acts as a central manager
+                            rather than a subsystem due to the
+                            limitations of the Blueprint-only
+                            project template.
+                        </p>
+
+                        <p>
+                            Card information is centralized using
+                            <code>Struct_Cards</code>, which contains
+                            properties such as the card name,
+                            Texture2D and other card-related data.
+                        </p>
+
+                        <p>
+                            When a card is played, BPCardManager
+                            determines where its effect needs to
+                            be handled. Card-specific effects are
+                            executed directly by the manager,
+                            while board-related effects are passed
+                            to the Chessboard.
+                        </p>
+
+                        <p>
+                            If an effect requires a decision,
+                            such as selecting a piece, the information
+                            is passed to the Player or Bot.
+                            Once a decision is made, the selected
+                            piece receives and executes the effect.
+                        </p>
+
+                    </article>
+
+                    <!-- Chess Piece -->
+                    <article class="contribution">
+
+                        <h3>Chess Piece</h3>
+
+                        <p>
+                            <code>BPChessPiece</code> is the parent
+                            class for all chess pieces and contains
+                            shared information used by its child
+                            classes, including their PieceName
+                            and attributes.
+                        </p>
+
+                        <p>
+                            It also contains a boolean called
+                            <code>NeedCardToMove</code>, which
+                            determines whether a specific piece
+                            requires a card to move.
+                        </p>
+
+                        <p>
+                            Whenever a piece is selected, its
+                            information is sent to the Chessboard,
+                            including the selected piece, its current
+                            position and its intended destination.
+                        </p>
+
+                        <p>
+                            This allows the Chessboard to handle
+                            movement while using the information
+                            provided by the piece to determine
+                            whether additional requirements
+                            must be met.
+                        </p>
+
+                    </article>
+
+                    <!-- Chessboard -->
+                    <article class="contribution">
+
+                        <h3>Chessboard &amp; Movement Validation</h3>
+
+                        <p>
+                            The Chessboard contains a function
+                            called <code>VerifCard</code>, which
+                            verifies whether the player or bot
+                            has the required card to move the
+                            selected piece.
+                        </p>
+
+                        <p>
+                            It checks the piece's
+                            <code>PieceName</code> and
+                            <code>NeedCardToMove</code> values
+                            to determine whether a card is required.
+                        </p>
+
+                        <p>
+                            Through BPCardManager, the Chessboard
+                            checks whether the required card has
+                            already been used. If
+                            <code>CardHasBeenUsed</code> is true,
+                            the Chessboard highlights the pieces
+                            that can be affected by that card and
+                            prevents the player from using
+                            another card.
+                        </p>
+
+                        <p>
+                            If the selected piece requires a card,
+                            the Chessboard asks BPCardManager
+                            whether the player or bot has the
+                            required card. If the card is available,
+                            the piece can move and the card is
+                            removed. Otherwise, movement is prevented.
+                        </p>
+
+                    </article>
+
+                    <!-- Narrative Progress -->
+                    <article class="contribution">
+
+                        <h3>Narrative Progression &amp; Save System</h3>
+
+                        <p>
+                            We created a dedicated Data Table,
+                            <code>DT_NarrativeProgress</code>,
+                            to store all narrative variables
+                            and their current state.
+                        </p>
+
+                        <p>
+                            Its columns contain the VariableName,
+                            its State (true or false) and the NextStory.
+                            This Data Table is the central source
+                            of persistent narrative progression.
+                        </p>
+
+                        <p>
+                            Before launching a script,
+                            <code>BP_NarrativeManager</code>
+                            checks the variables stored in the
+                            Ink Data Table against DT_NarrativeProgress
+                            to determine the player's current
+                            progression and build the appropriate
+                            dialogue.
+                        </p>
+
+                        <p>
+                            When BP_NarrativeManager encounters
+                            a variable change while processing
+                            a script, it updates the corresponding
+                            narrative variable and performs
+                            a hard save.
+                        </p>
+
+                        <p>
+                            When BP_NarrativeManager is constructed,
+                            it retrieves the appropriate story
+                            from the current Ink Data Table.
+                            The selected story is then sent to
+                            <code>W_DialogueBox</code>, which reads
+                            and displays the dialogue line by line.
+                        </p>
+
+                    </article>
+
+                    <!-- Narrative Scripts -->
+                    <article class="contribution">
+
+                        <h3>Narrative Scripts &amp; Data Tables</h3>
+
+                        <p>
+                            Each narrative script has its own
+                            dedicated Data Table containing
+                            the Name, DialogueLine, AudioLine
+                            and Image columns.
+                        </p>
+
+                        <p>
+                            Some Ink scripts only have a single
+                            version, while scripts with multiple
+                            versions are organized into their
+                            own folders.
+                        </p>
+
+                        <p>
+                            <code>BP_NarrativeManager</code>
+                            determines which version of the
+                            script should be used based on
+                            the player's current narrative
+                            progression.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        © Emmanuelle Cloutier · Gameplay Programmer
+    </footer>
+
+    <script>
+
+        // =========================================
+        // Navigation
+        // =========================================
+
+        const menu = document.querySelector('.menu');
+        const nav = document.querySelector('.navlinks');
+
+        menu.addEventListener('click', () => {
+
+            const open = nav.classList.toggle('open');
+
+            menu.setAttribute('aria-expanded', open);
+
+        });
+
+
+        // =========================================
+        // Gameplay Carousel
+        // =========================================
+
+        const carousel =
+            document.querySelector('#cozy-carousel');
+
+        const carouselImage =
+            carousel.querySelector('.carousel-image');
+
+        const dotsContainer =
+            carousel.querySelector('.carousel-dots');
+
+        const counter =
+            carousel.querySelector('.carousel-counter');
+
+        const toggleButton =
+            carousel.querySelector('.carousel-toggle');
+
+        const prevButton =
+            carousel.querySelector('.carousel-prev');
+
+        const nextButton =
+            carousel.querySelector('.carousel-next');
+
+
+        // =========================================
+        // Gameplay Images
+        // =========================================
+
+        const imageFolder = '../assets/cozychessu/';
+
+        const imageNames = [
+            'mainmenu.png',
+            'cutscene1.png',
+            'tutorial.png',
+            'hopscotch.png',
+            'puzzle0.png',
+            'dialogue.png',
+            'puzzle1.png',
+            'reward.png',
+            'lobby.png',
+            'puzzle2.png',
+            'dialogue2.png',
+            'puzzle3.png',
+            'cutscene2.png',
+            'puzzle4.png',
+            'dialogue3.png',
+            'puzzle5.png',
+            'cutscene3.png',
+            'puzzle6.png'
+        ];
+
+        const imagePaths = imageNames.map(
+            name => imageFolder + name
+        );
+
+
+        let images = [];
+        let currentIndex = 0;
+        let timer = null;
+        let hovering = false;
+
+        let paused = window.matchMedia(
+            '(prefers-reduced-motion: reduce)'
+        ).matches;
+
+
+        // =========================================
+        // Load Images
+        // =========================================
+
+        function loadImage(src) {
+
+            return new Promise(resolve => {
+
+                const img = new Image();
+
+                img.onload = () => resolve(src);
+
+                img.onerror = () => {
+                    console.warn('Image not found:', src);
+                    resolve(null);
+                };
+
+                img.src = src;
+
+            });
+
+        }
+
+
+        // =========================================
+        // Display Current Image
+        // =========================================
+
+        function showImage(index) {
+
+            if (!images.length) return;
+
+            currentIndex =
+                (index + images.length) % images.length;
+
+            carouselImage.src = images[currentIndex];
+
+            const imageName = images[currentIndex]
+                .split('/')
+                .pop()
+                .replace('.png', '');
+
+            carouselImage.alt =
+                `Cozy Chessu - ${imageName}`;
+
+            counter.textContent =
+                `${currentIndex + 1} / ${images.length}`;
+
+            dotsContainer.querySelectorAll('button')
+                .forEach((dot, i) => {
+
+                    dot.classList.toggle(
+                        'active',
+                        i === currentIndex
+                    );
+
+                    dot.setAttribute(
+                        'aria-pressed',
+                        i === currentIndex
+                    );
+
+                });
+
+        }
+
+
+        // =========================================
+        // Automatic Slideshow
+        // =========================================
+
+        function stopRotation() {
+
+            clearInterval(timer);
+
+            timer = null;
+
+        }
+
+
+        function startRotation() {
+
+            stopRotation();
+
+            if (!paused && !hovering && images.length > 1) {
+
+                timer = setInterval(() => {
+
+                    showImage(currentIndex + 1);
+
+                }, 4000);
+
+            }
+
+        }
+
+
+        function updateToggle() {
+
+            toggleButton.textContent = paused
+                ? 'Play slideshow'
+                : 'Pause slideshow';
+
+        }
+
+
+        // =========================================
+        // Previous & Next Buttons
+        // =========================================
+
+        prevButton.addEventListener('click', () => {
+
+            showImage(currentIndex - 1);
+
+            startRotation();
+
+        });
+
+
+        nextButton.addEventListener('click', () => {
+
+            showImage(currentIndex + 1);
+
+            startRotation();
+
+        });
+
+
+        // =========================================
+        // Pause & Play
+        // =========================================
+
+        toggleButton.addEventListener('click', () => {
+
+            paused = !paused;
+
+            updateToggle();
+
+            startRotation();
+
+        });
+
+
+        // =========================================
+        // Mouse Hover
+        // =========================================
+
+        carousel.addEventListener('mouseenter', () => {
+
+            hovering = true;
+
+            stopRotation();
+
+        });
+
+
+        carousel.addEventListener('mouseleave', () => {
+
+            hovering = false;
+
+            startRotation();
+
+        });
+
+
+        // =========================================
+        // Keyboard Navigation
+        // =========================================
+
+        carousel.addEventListener('keydown', event => {
+
+            if (event.key === 'ArrowLeft') {
+
+                event.preventDefault();
+
+                showImage(currentIndex - 1);
+
+                startRotation();
+
+            }
+
+            if (event.key === 'ArrowRight') {
+
+                event.preventDefault();
+
+                showImage(currentIndex + 1);
+
+                startRotation();
+
+            }
+
+        });
+
+
+        // =========================================
+        // Initialize Carousel
+        // =========================================
+
+        async function initializeCarousel() {
+
+            const loadedImages = await Promise.all(
+                imagePaths.map(loadImage)
+            );
+
+            images = loadedImages.filter(Boolean);
+
+
+            // Fallback image
+
+            if (!images.length) {
+
+                carouselImage.src = '../assets/cozy.png';
+
+                prevButton.hidden = true;
+                nextButton.hidden = true;
+                toggleButton.hidden = true;
+                counter.hidden = true;
+                dotsContainer.hidden = true;
+
+                return;
+
+            }
+
+
+            // Create navigation dots
+
+            images.forEach((src, index) => {
+
+                const dot = document.createElement('button');
+
+                dot.type = 'button';
+
+                dot.setAttribute(
+                    'aria-label',
+                    `Show image ${index + 1}`
+                );
+
+                dot.addEventListener('click', () => {
+
+                    showImage(index);
+
+                    startRotation();
+
+                });
+
+                dotsContainer.appendChild(dot);
+
+            });
+
+
+            // Hide controls if only one image is available
+
+            if (images.length === 1) {
+
+                prevButton.hidden = true;
+                nextButton.hidden = true;
+                toggleButton.hidden = true;
+                dotsContainer.hidden = true;
+
+            }
+
+
+            showImage(0);
+
+            updateToggle();
+
+            startRotation();
+
+        }
+
+
+        initializeCarousel();
+
+    </script>
+
+</body>
+</html>

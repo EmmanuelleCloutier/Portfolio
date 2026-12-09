@@ -1,0 +1,873 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+    <title>Critter Eats | Emmanuelle Cloutier</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+    <link href="../style.css" rel="stylesheet"/>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="container">
+
+            <a class="brand" href="../index.html#home">
+                emmanuelle.
+            </a>
+
+            <button class="menu"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <div class="navlinks">
+                <a href="../index.html#projects">Projects</a>
+                <a href="../skills.html">Skills</a>
+                <a href="../about.html#about">About</a>
+                <a href="../index.html#contact">Contact</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main id="project-detail">
+
+        <section class="container section detail">
+
+            <a class="back-link" href="../index.html#projects">
+                ← Back to projects
+            </a>
+
+            <h1>Critter Eats</h1>
+
+            <p class="muted">
+                Gameplay Programmer
+            </p>
+
+            <!-- Gameplay Carousel & Project Information -->
+            <div class="detail-grid">
+
+                <!-- Gameplay Carousel -->
+                <div class="game-carousel" id="critter-carousel">
+
+                    <div class="carousel-viewport">
+
+                        <img class="carousel-image"
+                             src="../assets/crittereats/lvl1.png"
+                             alt="Critter Eats gameplay"/>
+
+                        <button class="carousel-arrow carousel-prev"
+                                type="button"
+                                aria-label="Previous image">
+                            &#10094;
+                        </button>
+
+                        <button class="carousel-arrow carousel-next"
+                                type="button"
+                                aria-label="Next image">
+                            &#10095;
+                        </button>
+
+                        <span class="carousel-counter">
+                            1 / 9
+                        </span>
+
+                    </div>
+
+                    <div class="carousel-dots"></div>
+
+                    <button class="carousel-toggle" type="button">
+                        Pause slideshow
+                    </button>
+
+                </div>
+
+                <!-- Project Information -->
+                <div class="project-information">
+
+                    <h2>Project information</h2>
+
+                    <dl>
+                        <dt>Technology</dt>
+                        <dd>Unreal Engine / C++</dd>
+
+                        <dt>Project type</dt>
+                        <dd>
+                            Academic project · Game Creation (Bachelor's)
+                        </dd>
+
+                        <dt>Dates</dt>
+                        <dd>March 17 – December 12, 2025</dd>
+
+                        <dt>Team</dt>
+                        <dd>16 people</dd>
+
+                        <dt>Institution</dt>
+                        <dd>Université du Québec à Chicoutimi</dd>
+
+                        <dt>Genre</dt>
+                        <dd>3D · Platformer · Delivery</dd>
+
+                        <dt>Role</dt>
+                        <dd>Gameplay Programmer</dd>
+                    </dl>
+
+                    <a class="btn primary"
+                       href="https://uqac.itch.io/critter-eats"
+                       rel="noopener noreferrer"
+                       target="_blank">
+                        View on Itch.io ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- About the Game -->
+            <section class="project-overview">
+
+                <h2>About the game</h2>
+
+                <p class="game-tagline">
+                    Explore, navigate and complete deliveries
+                    before time runs out.
+                </p>
+
+                <p>
+                    Critter Eats is a 3D game centered around
+                    exploration, platforming and time-limited
+                    deliveries. Players navigate different
+                    environments, locate delivery objectives
+                    and complete them before their timers expire.
+                </p>
+
+                <p>
+                    The game was developed as part of the Game
+                    Creation course at the Université du Québec
+                    à Chicoutimi, in collaboration with a
+                    multidisciplinary team of 16 people.
+                </p>
+
+            </section>
+
+            <!-- My Contributions -->
+            <section class="project-contributions">
+
+                <h2>My contributions</h2>
+
+                <p class="muted">
+                    Gameplay systems, dynamic delivery spawning,
+                    player guidance and tutorial progression.
+                </p>
+
+                <div class="contributions-grid">
+
+                    <!-- Delivery Spawn Points -->
+                    <article class="contribution">
+
+                        <h3>Delivery Spawn Points</h3>
+
+                        <p>
+                            I designed and implemented a spawn point
+                            system to define valid delivery locations
+                            throughout the game environments.
+                        </p>
+
+                        <p>
+                            Each <code>SpawnPoint</code> is a
+                            lightweight actor containing a static
+                            mesh without collision. Level designers
+                            can place these actors directly within
+                            the scene to determine where deliveries
+                            may appear.
+                        </p>
+
+                        <p>
+                            These actors provide a visual reference
+                            for level designers while keeping
+                            delivery placement separate from the
+                            spawning logic.
+                        </p>
+
+                        <p>
+                            This approach allows delivery locations
+                            to be adjusted without modifying the
+                            underlying gameplay code.
+                        </p>
+
+                    </article>
+
+                    <!-- Spawn Manager -->
+                    <article class="contribution">
+
+                        <h3>Spawn Manager &amp; Score Management</h3>
+
+                        <p>
+                            I developed a centralized
+                            <code>SpawnManager</code> responsible
+                            for managing delivery spawning and
+                            player score progression.
+                        </p>
+
+                        <p>
+                            At the beginning of the game, the
+                            Spawn Manager retrieves all SpawnPoint
+                            actors placed within the level.
+                        </p>
+
+                        <p>
+                            It randomly selects a location from
+                            half of the available spawn point list,
+                            helping reduce repetitive delivery
+                            locations and improve gameplay variety.
+                        </p>
+
+                        <p>
+                            Whenever a delivery is completed or
+                            its timer expires, the manager generates
+                            a new delivery at another location.
+                        </p>
+
+                        <p>
+                            The Spawn Manager also handles the
+                            player's score by adding or removing
+                            a point depending on the success or
+                            failure of a delivery.
+                        </p>
+
+                    </article>
+
+                    <!-- Time-Limited Deliveries -->
+                    <article class="contribution">
+
+                        <h3>Time-Limited Deliveries</h3>
+
+                        <p>
+                            I implemented a time-based delivery
+                            mechanic to introduce urgency and
+                            encourage efficient navigation
+                            throughout the levels.
+                        </p>
+
+                        <p>
+                            Each delivery is spawned at a location
+                            selected by the Spawn Manager and
+                            contains its own expiration timer.
+                        </p>
+
+                        <p>
+                            When the player reaches a delivery,
+                            it disappears and contributes to
+                            their score.
+                        </p>
+
+                        <p>
+                            If the timer expires before the player
+                            reaches the objective, the delivery
+                            automatically despawns and the
+                            corresponding score penalty is applied.
+                        </p>
+
+                        <p>
+                            Each delivery is also associated with
+                            a waypoint that helps the player
+                            locate its position within the world.
+                        </p>
+
+                    </article>
+
+                    <!-- Real-Time Progress Feedback -->
+                    <article class="contribution">
+
+                        <h3>Real-Time Progress Feedback</h3>
+
+                        <p>
+                            I implemented a visual progress
+                            feedback system for active deliveries.
+                        </p>
+
+                        <p>
+                            Each delivery contains its own
+                            progress bar, displaying the remaining
+                            time before expiration.
+                        </p>
+
+                        <p>
+                            These progress bars are updated in
+                            real time according to the current
+                            state of the delivery timer.
+                        </p>
+
+                        <p>
+                            This provides immediate feedback,
+                            allowing players to evaluate the
+                            urgency of their objectives and
+                            prioritize deliveries accordingly.
+                        </p>
+
+                    </article>
+
+                    <!-- Waypoints -->
+                    <article class="contribution">
+
+                        <h3>Dynamic Waypoint System</h3>
+
+                        <p>
+                            I developed a reusable Actor Component
+                            responsible for managing delivery
+                            waypoints and directional indicators.
+                        </p>
+
+                        <p>
+                            The component determines whether
+                            the associated delivery is currently
+                            visible on the player's screen.
+                        </p>
+
+                        <p>
+                            When the delivery moves outside
+                            the player's field of view, an
+                            on-screen indicator appears to
+                            display its direction.
+                        </p>
+
+                        <p>
+                            The indicator also displays the
+                            remaining time before the delivery
+                            expires, combining navigation
+                            assistance with time-based feedback.
+                        </p>
+
+                        <p>
+                            Its screen position is dynamically
+                            updated according to the delivery's
+                            position within the game world.
+                        </p>
+
+                        <p>
+                            Using an Actor Component keeps
+                            waypoint logic modular and separate
+                            from the delivery spawning system.
+                        </p>
+
+                    </article>
+
+                    <!-- Tutorial Progression -->
+                    <article class="contribution">
+
+                        <h3>Tutorial Progression System</h3>
+
+                        <p>
+                            I implemented a tutorial progression
+                            system using lightweight actors
+                            called <code>TutoStep</code>.
+                        </p>
+
+                        <p>
+                            Each TutoStep contains an index
+                            representing a specific stage
+                            of the tutorial.
+                        </p>
+
+                        <p>
+                            These actors identify the player's
+                            current position within the tutorial
+                            and trigger progression based on
+                            their associated index.
+                        </p>
+
+                        <p>
+                            Deliveries also use a different
+                            behavior during the tutorial.
+                            When their timer expires, they
+                            respawn at the same location
+                            instead of appearing elsewhere.
+                        </p>
+
+                        <p>
+                            This prevents expired deliveries
+                            from blocking tutorial progression
+                            and ensures players can complete
+                            the required objectives.
+                        </p>
+
+                    </article>
+
+                    <!-- Boss Dialogue & Hub Narrative -->
+                    <article class="contribution">
+
+                        <h3>Boss Dialogue &amp; Hub Narrative</h3>
+
+                        <p>
+                            I implemented a dialogue system
+                            for the Boss character using
+                            multiple arrays of text strings.
+                        </p>
+
+                        <p>
+                            The system contains four dialogue
+                            sequences:
+                        </p>
+
+                        <ul>
+                            <li>Two tutorial dialogue sequences.</li>
+                            <li>One hub sequence after Level 1.</li>
+                            <li>One Level 2 dialogue sequence.</li>
+                        </ul>
+
+                        <p>
+                            Each sequence displays its first
+                            dialogue line within a UI widget.
+                            The player advances to the next
+                            line by pressing the A button
+                            on the controller.
+                        </p>
+
+                        <p>
+                            I reused the same dialogue logic
+                            within the hub to maintain consistent
+                            narrative interactions across
+                            different environments.
+                        </p>
+
+                        <p>
+                            Once the hub dialogue sequence
+                            is completed, it does not repeat
+                            during the current game session.
+                            Restarting the game resets this state.
+                        </p>
+
+                    </article>
+
+                    <!-- Collision Bug Fixing -->
+                    <article class="contribution">
+
+                        <h3>Collision Bug Fixing</h3>
+
+                        <p>
+                            During gameplay testing, I identified
+                            a collision issue involving SpawnPoint
+                            actors placed throughout the levels.
+                        </p>
+
+                        <p>
+                            Their static mesh collisions were
+                            interfering with player movement
+                            and delivery spawning.
+                        </p>
+
+                        <p>
+                            I resolved the issue by disabling
+                            collisions on these actors while
+                            preserving their visual representation
+                            for level designers.
+                        </p>
+
+                        <p>
+                            This ensured that spawn points
+                            could fulfill their gameplay purpose
+                            without creating invisible obstacles
+                            within the environment.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- Teammates -->
+            <section class="project-team">
+
+                <h2>Teammates</h2>
+
+                <ul class="team-list">
+                    <li>Tamara Antoun</li>
+                    <li>Lauriane Bouchard</li>
+                    <li>Maxim Boudreau</li>
+                    <li>Axel Bureau</li>
+                    <li>Laurianne Chasse</li>
+                    <li>Tianchle Chen</li>
+                    <li>Guillaume Cloutier</li>
+                    <li>Lorik Gauthier</li>
+                    <li>Maggie Li</li>
+                    <li>Adam Maps</li>
+                    <li>Emily Paulet</li>
+                    <li>Yanis Reynaud</li>
+                    <li>Tristan St-Arnaud</li>
+                    <li>Emmanuelle Tremblay</li>
+                    <li>Victor Vieux-Melchior</li>
+                </ul>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        © Emmanuelle Cloutier · Gameplay Programmer
+    </footer>
+
+    <script>
+
+        // =========================================
+        // Navigation
+        // =========================================
+
+        const menu = document.querySelector('.menu');
+        const nav = document.querySelector('.navlinks');
+
+        menu.addEventListener('click', () => {
+
+            const open = nav.classList.toggle('open');
+
+            menu.setAttribute('aria-expanded', open);
+
+        });
+
+
+        // =========================================
+        // Gameplay Carousel
+        // =========================================
+
+        const carousel =
+            document.querySelector('#critter-carousel');
+
+        const carouselImage =
+            carousel.querySelector('.carousel-image');
+
+        const dotsContainer =
+            carousel.querySelector('.carousel-dots');
+
+        const counter =
+            carousel.querySelector('.carousel-counter');
+
+        const toggleButton =
+            carousel.querySelector('.carousel-toggle');
+
+        const prevButton =
+            carousel.querySelector('.carousel-prev');
+
+        const nextButton =
+            carousel.querySelector('.carousel-next');
+
+
+        // =========================================
+        // Gameplay Images
+        // =========================================
+
+        const imageFolder = '../assets/crittereats/';
+
+        const imageNames = [
+            'lvl1.png',
+            'tutoboss.png',
+            'tutojump.png',
+            'tutolivraison.png',
+            'lvl1livraison.png',
+            'waypoint.png',
+            'hubtext.png',
+            'lvl2.png',
+            'lvl2livraison.png'
+        ];
+
+        const imagePaths = imageNames.map(
+            name => imageFolder + name
+        );
+
+
+        let images = [];
+        let currentIndex = 0;
+        let timer = null;
+        let hovering = false;
+
+        let paused = window.matchMedia(
+            '(prefers-reduced-motion: reduce)'
+        ).matches;
+
+
+        // =========================================
+        // Load Images
+        // =========================================
+
+        function loadImage(src) {
+
+            return new Promise(resolve => {
+
+                const img = new Image();
+
+                img.onload = () => resolve(src);
+
+                img.onerror = () => {
+                    console.warn('Image not found:', src);
+                    resolve(null);
+                };
+
+                img.src = src;
+
+            });
+
+        }
+
+
+        // =========================================
+        // Display Current Image
+        // =========================================
+
+        function showImage(index) {
+
+            if (!images.length) return;
+
+            currentIndex =
+                (index + images.length) % images.length;
+
+            carouselImage.src = images[currentIndex];
+
+            const imageName = images[currentIndex]
+                .split('/')
+                .pop()
+                .replace('.png', '');
+
+            carouselImage.alt =
+                `Critter Eats - ${imageName}`;
+
+            counter.textContent =
+                `${currentIndex + 1} / ${images.length}`;
+
+            dotsContainer.querySelectorAll('button')
+                .forEach((dot, i) => {
+
+                    dot.classList.toggle(
+                        'active',
+                        i === currentIndex
+                    );
+
+                    dot.setAttribute(
+                        'aria-pressed',
+                        i === currentIndex
+                    );
+
+                });
+
+        }
+
+
+        // =========================================
+        // Automatic Slideshow
+        // =========================================
+
+        function stopRotation() {
+
+            clearInterval(timer);
+
+            timer = null;
+
+        }
+
+
+        function startRotation() {
+
+            stopRotation();
+
+            if (!paused && !hovering && images.length > 1) {
+
+                timer = setInterval(() => {
+
+                    showImage(currentIndex + 1);
+
+                }, 4000);
+
+            }
+
+        }
+
+
+        function updateToggle() {
+
+            toggleButton.textContent = paused
+                ? 'Play slideshow'
+                : 'Pause slideshow';
+
+        }
+
+
+        // =========================================
+        // Previous & Next Buttons
+        // =========================================
+
+        prevButton.addEventListener('click', () => {
+
+            showImage(currentIndex - 1);
+
+            startRotation();
+
+        });
+
+
+        nextButton.addEventListener('click', () => {
+
+            showImage(currentIndex + 1);
+
+            startRotation();
+
+        });
+
+
+        // =========================================
+        // Pause & Play
+        // =========================================
+
+        toggleButton.addEventListener('click', () => {
+
+            paused = !paused;
+
+            updateToggle();
+
+            startRotation();
+
+        });
+
+
+        // =========================================
+        // Mouse Hover
+        // =========================================
+
+        carousel.addEventListener('mouseenter', () => {
+
+            hovering = true;
+
+            stopRotation();
+
+        });
+
+
+        carousel.addEventListener('mouseleave', () => {
+
+            hovering = false;
+
+            startRotation();
+
+        });
+
+
+        // =========================================
+        // Keyboard Navigation
+        // =========================================
+
+        carousel.addEventListener('keydown', event => {
+
+            if (event.key === 'ArrowLeft') {
+
+                event.preventDefault();
+
+                showImage(currentIndex - 1);
+
+                startRotation();
+
+            }
+
+            if (event.key === 'ArrowRight') {
+
+                event.preventDefault();
+
+                showImage(currentIndex + 1);
+
+                startRotation();
+
+            }
+
+        });
+
+
+        // =========================================
+        // Initialize Carousel
+        // =========================================
+
+        async function initializeCarousel() {
+
+            const loadedImages = await Promise.all(
+                imagePaths.map(loadImage)
+            );
+
+            images = loadedImages.filter(Boolean);
+
+
+            // Fallback image
+
+            if (!images.length) {
+
+                carouselImage.src = '../assets/critter.png';
+
+                prevButton.hidden = true;
+                nextButton.hidden = true;
+                toggleButton.hidden = true;
+                counter.hidden = true;
+                dotsContainer.hidden = true;
+
+                return;
+
+            }
+
+
+            // Create navigation dots
+
+            images.forEach((src, index) => {
+
+                const dot = document.createElement('button');
+
+                dot.type = 'button';
+
+                dot.setAttribute(
+                    'aria-label',
+                    `Show image ${index + 1}`
+                );
+
+                dot.addEventListener('click', () => {
+
+                    showImage(index);
+
+                    startRotation();
+
+                });
+
+                dotsContainer.appendChild(dot);
+
+            });
+
+
+            // Hide controls if only one image is available
+
+            if (images.length === 1) {
+
+                prevButton.hidden = true;
+                nextButton.hidden = true;
+                toggleButton.hidden = true;
+                dotsContainer.hidden = true;
+
+            }
+
+
+            showImage(0);
+
+            updateToggle();
+
+            startRotation();
+
+        }
+
+
+        initializeCarousel();
+
+    </script>
+
+</body>
+</html>
