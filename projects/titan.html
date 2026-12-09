@@ -1,43 +1,761 @@
+
 <!DOCTYPE html>
-
 <html lang="en">
-<head>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet"/>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Titan | Emmanuelle Cloutier</title>
-<link href="../style.css" rel="stylesheet"/>
-</head>
-<body>
-<header>
-<nav class="container">
-<a aria-current="page" class="brand" href="../index.html#home">
-     emmanuelle.
-    </a>
-<button aria-expanded="false" aria-label="Toggle navigation" class="menu">
-     ☰
-    </button>
-<div class="navlinks">
-<a href="../index.html#projects">
-      Projects
-     </a>
-<a href="../skills.html">
-      Skills
-     </a>
-<a href="../about.html#about">
-      About
-     </a>
 
-<a href="../index.html#contact">
-      Contact
-     </a>
-</div>
-</nav>
-</header>
-<main id="project-detail"><section class="container section detail"><a class="back-link" href="../index.html#projects">← Back to projects</a><h1>Titan</h1><p class="muted">Gameplay Programmer</p><div class="detail-grid"><div class="cover"><span class="placeholder">Titan</span><img alt="" onerror="this.remove()" src="../assets/titan.png"/></div><div><h2>Project information</h2><dl><dt>Technology</dt><dd>Custom engine using Godot / C++</dd><dt>Project type</dt><dd>Academic project · Video Game Seminar (Master’s)</dd><dt>Dates</dt><dd>September 17 – December 17, 2026</dd><dt>Team</dt><dd>9 people</dd></dl><p>Steam release coming soon</p></div></div><h2>Teammates</h2><ul class="team-list"><li>Pierre</li><li>Matthis</li><li>Quentin</li><li>Alexandre</li><li>Bastien Gadoury</li><li>Fanch</li><li>Lilian</li><li>Tianle</li></ul><!-- Add gameplay media and technical contributions here. --></section></main>
-<footer>
-   © Emmanuelle Cloutier · Gameplay Programmer
-  </footer>
-<script>const menu=document.querySelector('.menu'),nav=document.querySelector('.navlinks');menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',open)});</script>
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+    <title>Titan | Emmanuelle Cloutier</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+    <link href="../style.css" rel="stylesheet"/>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="container">
+
+            <a class="brand" href="../index.html#home">
+                emmanuelle.
+            </a>
+
+            <button class="menu"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                ☰
+            </button>
+
+            <div class="navlinks">
+                <a href="../index.html#projects">Projects</a>
+                <a href="../skills.html">Skills</a>
+                <a href="../about.html#about">About</a>
+                <a href="../index.html#contact">Contact</a>
+            </div>
+
+        </nav>
+    </header>
+
+    <main id="project-detail">
+
+        <section class="container section detail">
+
+            <a class="back-link" href="../index.html#projects">
+                ← Back to projects
+            </a>
+
+            <h1>Titan</h1>
+
+            <p class="muted">
+                Gameplay Programmer
+            </p>
+
+            <!-- Gameplay Carousel & Project Information -->
+            <div class="detail-grid">
+
+                <!-- Gameplay Carousel -->
+                <div class="game-carousel" id="titan-carousel">
+
+                    <div class="carousel-viewport">
+
+                        <img class="carousel-image"
+                             src="../assets/titan/ingame.png"
+                             alt="Titan gameplay"/>
+
+                        <button class="carousel-arrow carousel-prev"
+                                type="button"
+                                aria-label="Previous image">
+                            &#10094;
+                        </button>
+
+                        <button class="carousel-arrow carousel-next"
+                                type="button"
+                                aria-label="Next image">
+                            &#10095;
+                        </button>
+
+                        <span class="carousel-counter">
+                            1 / 6
+                        </span>
+
+                    </div>
+
+                    <div class="carousel-dots"></div>
+
+                    <button class="carousel-toggle" type="button">
+                        Pause slideshow
+                    </button>
+
+                </div>
+
+                <!-- Project Information -->
+                <div class="project-information">
+
+                    <h2>Project information</h2>
+
+                    <dl>
+                        <dt>Technology</dt>
+                        <dd>Custom Engine / Godot 4.7 / C++</dd>
+
+                     
+
+                        <dt>Project type</dt>
+                        <dd>
+                            Academic project · Video Game Seminar
+                            (Master’s)
+                        </dd>
+
+                        <dt>Dates</dt>
+                        <dd>September 17 – December 17, 2026</dd>
+
+                        <dt>Team</dt>
+                        <dd>9 people</dd>
+
+                         <dt>Genre</dt>
+                        <dd>Turn-Based Tactical Strategy</dd>
+
+                        <dt>Role</dt>
+                        <dd>Gameplay Programmer</dd>
+
+                        <dt>Status</dt>
+                        <dd>In development</dd>
+                    </dl>
+
+                    <p class="muted">
+                        Steam release coming soon
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- About the Game -->
+            <section class="project-overview">
+
+                <h2>About the game</h2>
+
+                <p class="game-tagline">
+                    Every move matters. Every ability counts.
+                </p>
+
+                <p>
+                    Titan is an isometric turn-based tactical game
+                    developed as part of the Video Game Seminar
+                    during my Master's degree in Computer Science
+                    at the Université du Québec à Chicoutimi (UQAC).
+                </p>
+
+                <p>
+                    The game focuses on strategic grid-based
+                    movement, tactical combat, ability management,
+                    and resource management. Players must carefully
+                    choose between moving, attacking, defending,
+                    and using boosts during their turns.
+                </p>
+
+                <p>
+                    Developed by a team of nine people, the project
+                    uses a custom C++ gameplay architecture
+                    integrated into Godot, with a focus on modularity,
+                    reusable systems, and separation of responsibilities
+                    between gameplay, core, and rendering systems.
+                </p>
+
+            </section>
+
+            <!-- My Contributions -->
+            <section class="project-contributions">
+
+                <h2>My contributions</h2>
+
+                <div class="contributions-grid">
+
+                    <!-- Grid-Based Movement -->
+                    <article class="contribution">
+
+                        <h3>Grid-Based Movement</h3>
+
+                        <p>
+                            I developed the player movement system
+                            and integrated it with the existing
+                            isometric grid architecture.
+                        </p>
+
+                        <ul>
+                            <li>
+                                Developed PlayerGridMovement,
+                                PlayerController, and GridManager
+                                to manage player movement and
+                                runtime grid access.
+                            </li>
+
+                            <li>
+                                Implemented directional inputs,
+                                grid-to-world position synchronization,
+                                and dynamic grid wrapping.
+                            </li>
+
+                            <li>
+                                Developed individual tile interaction
+                                states and integrated player movement
+                                with turn-based action restrictions.
+                            </li>
+                        </ul>
+
+                    </article>
+
+                    <!-- Gameplay Ability System -->
+                    <article class="contribution">
+
+                        <h3>Gameplay Ability System (GAS)</h3>
+
+                        <p>
+                            I designed and implemented a reusable
+                            Gameplay Ability System in C++,
+                            separating ability calculations from
+                            combat execution and character-specific
+                            behavior.
+                        </p>
+
+                        <ul>
+                            <li>
+                                Implemented four ability types:
+                                Melee, Line, Area, and Shield,
+                                integrated with the existing
+                                Gameplay Tags system.
+                            </li>
+
+                            <li>
+                                Developed affected-tile calculations
+                                for adjacent attacks, directional
+                                line attacks, and area-of-effect
+                                abilities.
+                            </li>
+
+                            <li>
+                                Designed a shared ability architecture
+                                that can be activated by both
+                                player inputs and enemy AI.
+                            </li>
+                        </ul>
+
+                    </article>
+
+                    <!-- Combat System Architecture -->
+                    <article class="contribution">
+
+                        <h3>Combat System Architecture</h3>
+
+                        <p>
+                            I refactored the combat architecture
+                            to remove hardcoded enemy-specific
+                            logic and establish a modular,
+                            team-based targeting system.
+                        </p>
+
+                        <ul>
+                            <li>
+                                Developed FighterComponent to
+                                identify combatants, their teams,
+                                and their associated health data.
+                            </li>
+
+                            <li>
+                                Implemented tile-based target
+                                detection, allowing the CombatSystem
+                                to identify opposing fighters
+                                within affected tiles.
+                            </li>
+
+                            <li>
+                                Separated ability calculations,
+                                target detection, and damage
+                                application into independent,
+                                reusable gameplay systems.
+                            </li>
+                        </ul>
+
+                    </article>
+
+                    <!-- Health & Turn-Based Combat -->
+                    <article class="contribution">
+
+                        <h3>Health &amp; Turn-Based Combat</h3>
+
+                        <p>
+                            I connected combat abilities to
+                            character health and the existing
+                            turn-based architecture to establish
+                            a functional combat loop.
+                        </p>
+
+                        <ul>
+                            <li>
+                                Developed a reusable HealthComponent
+                                supporting damage, healing,
+                                and death detection.
+                            </li>
+
+                            <li>
+                                Integrated player and enemy
+                                ability activation with the
+                                existing turn management system.
+                            </li>
+
+                            <li>
+                                Implemented shield-based damage
+                                absorption and enforced the
+                                one-action-per-turn gameplay rule
+                                for the player.
+                            </li>
+                        </ul>
+
+                    </article>
+
+                    <!-- Inventory & Boost Systems -->
+                    <article class="contribution">
+
+                        <h3>Inventory &amp; Boost Systems</h3>
+
+                        <p>
+                            I developed a modular inventory
+                            and boost architecture to introduce
+                            additional tactical decisions
+                            during combat.
+                        </p>
+
+                        <ul>
+                            <li>
+                                Created BoostInventory to
+                                manage available consumable
+                                boosts and their quantities.
+                            </li>
+
+                            <li>
+                                Implemented Healing Boosts
+                                restoring 30 HP and Damage
+                                Boosts increasing the next
+                                attack's damage by 25%.
+                            </li>
+
+                            <li>
+                                Integrated boost activation
+                                with PlayerController while
+                                keeping the system reusable
+                                for future combatants.
+                            </li>
+                        </ul>
+
+                    </article>
+
+                    <!-- Unit Testing & Debugging -->
+                    <article class="contribution">
+
+                        <h3>Unit Testing &amp; Debugging</h3>
+
+                        <p>
+                            Throughout development, I focused
+                            on validating gameplay behavior,
+                            improving code maintainability,
+                            and reducing dependencies between
+                            systems.
+                        </p>
+
+                        <ul>
+                            <li>
+                                Developed unit tests for
+                                grid-based player movement
+                                and ability targeting.
+                            </li>
+
+                            <li>
+                                Validated directional line
+                                attacks across all four grid
+                                directions and verified
+                                consistent damage calculations.
+                            </li>
+
+                            <li>
+                                Added debugging logs, component
+                                validation, and runtime testing
+                                in Godot to investigate gameplay
+                                and integration issues.
+                            </li>
+                        </ul>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- Teammates -->
+            <section class="project-team">
+
+                <h2>Teammates</h2>
+
+                <ul class="team-list">
+                    <li>Pierre</li>
+                    <li>Matthis</li>
+                    <li>Quentin</li>
+                    <li>Alexandre</li>
+                    <li>Bastien Gadoury</li>
+                    <li>Fanch</li>
+                    <li>Lilian</li>
+                    <li>Tianle</li>
+                </ul>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        © Emmanuelle Cloutier · Gameplay Programmer
+    </footer>
+
+    <script>
+
+        // =========================================
+        // Navigation
+        // =========================================
+
+        const menu = document.querySelector('.menu');
+        const nav = document.querySelector('.navlinks');
+
+        menu.addEventListener('click', () => {
+
+            const open = nav.classList.toggle('open');
+
+            menu.setAttribute('aria-expanded', open);
+
+        });
+
+
+        // =========================================
+        // Gameplay Carousel
+        // =========================================
+
+        const carousel =
+            document.querySelector('#titan-carousel');
+
+        const carouselImage =
+            carousel.querySelector('.carousel-image');
+
+        const dotsContainer =
+            carousel.querySelector('.carousel-dots');
+
+        const counter =
+            carousel.querySelector('.carousel-counter');
+
+        const toggleButton =
+            carousel.querySelector('.carousel-toggle');
+
+        const prevButton =
+            carousel.querySelector('.carousel-prev');
+
+        const nextButton =
+            carousel.querySelector('.carousel-next');
+
+
+        // =========================================
+        // Gameplay Images
+        // =========================================
+
+        const imageFolder = '../assets/titan/';
+
+        const imageNames = [
+            'ingame.png',
+            'ingame2.png',
+            'ingame3.png',
+            'ingame4.png',
+            'ingame5.png',
+            'ingame6.png'
+        ];
+
+        const imagePaths = imageNames.map(
+            name => imageFolder + name
+        );
+
+        let images = [];
+        let currentIndex = 0;
+        let timer = null;
+        let hovering = false;
+
+        let paused = window.matchMedia(
+            '(prefers-reduced-motion: reduce)'
+        ).matches;
+
+
+        // =========================================
+        // Load Images
+        // =========================================
+
+        function loadImage(src) {
+
+            return new Promise(resolve => {
+
+                const img = new Image();
+
+                img.onload = () => resolve(src);
+
+                img.onerror = () => {
+
+                    console.warn('Image not found:', src);
+
+                    resolve(null);
+
+                };
+
+                img.src = src;
+
+            });
+
+        }
+
+
+        // =========================================
+        // Display Current Image
+        // =========================================
+
+        function showImage(index) {
+
+            if (!images.length) return;
+
+            currentIndex =
+                (index + images.length) % images.length;
+
+            carouselImage.src = images[currentIndex];
+
+            carouselImage.alt =
+                `Titan gameplay - Screenshot ${currentIndex + 1}`;
+
+            counter.textContent =
+                `${currentIndex + 1} / ${images.length}`;
+
+            dotsContainer.querySelectorAll('button')
+                .forEach((dot, i) => {
+
+                    dot.classList.toggle(
+                        'active',
+                        i === currentIndex
+                    );
+
+                    dot.setAttribute(
+                        'aria-pressed',
+                        i === currentIndex
+                    );
+
+                });
+
+        }
+
+
+        // =========================================
+        // Automatic Slideshow
+        // =========================================
+
+        function stopRotation() {
+
+            clearInterval(timer);
+
+            timer = null;
+
+        }
+
+        function startRotation() {
+
+            stopRotation();
+
+            if (!paused && !hovering && images.length > 1) {
+
+                timer = setInterval(() => {
+
+                    showImage(currentIndex + 1);
+
+                }, 4000);
+
+            }
+
+        }
+
+        function updateToggle() {
+
+            toggleButton.textContent = paused
+                ? 'Play slideshow'
+                : 'Pause slideshow';
+
+        }
+
+
+        // =========================================
+        // Previous & Next Buttons
+        // =========================================
+
+        prevButton.addEventListener('click', () => {
+
+            showImage(currentIndex - 1);
+
+            startRotation();
+
+        });
+
+        nextButton.addEventListener('click', () => {
+
+            showImage(currentIndex + 1);
+
+            startRotation();
+
+        });
+
+
+        // =========================================
+        // Pause & Play
+        // =========================================
+
+        toggleButton.addEventListener('click', () => {
+
+            paused = !paused;
+
+            updateToggle();
+
+            startRotation();
+
+        });
+
+
+        // =========================================
+        // Mouse Hover
+        // =========================================
+
+        carousel.addEventListener('mouseenter', () => {
+
+            hovering = true;
+
+            stopRotation();
+
+        });
+
+        carousel.addEventListener('mouseleave', () => {
+
+            hovering = false;
+
+            startRotation();
+
+        });
+
+
+        // =========================================
+        // Keyboard Navigation
+        // =========================================
+
+        carousel.addEventListener('keydown', event => {
+
+            if (event.key === 'ArrowLeft') {
+
+                event.preventDefault();
+
+                showImage(currentIndex - 1);
+
+                startRotation();
+
+            }
+
+            if (event.key === 'ArrowRight') {
+
+                event.preventDefault();
+
+                showImage(currentIndex + 1);
+
+                startRotation();
+
+            }
+
+        });
+
+
+        // =========================================
+        // Initialize Carousel
+        // =========================================
+
+        async function initializeCarousel() {
+
+            const loadedImages = await Promise.all(
+                imagePaths.map(loadImage)
+            );
+
+            images = loadedImages.filter(Boolean);
+
+
+            // Fallback image
+
+            if (!images.length) {
+
+                carouselImage.src = '../assets/titan.png';
+
+                prevButton.hidden = true;
+                nextButton.hidden = true;
+                toggleButton.hidden = true;
+                counter.hidden = true;
+                dotsContainer.hidden = true;
+
+                return;
+
+            }
+
+
+            // Create navigation dots
+
+            images.forEach((src, index) => {
+
+                const dot = document.createElement('button');
+
+                dot.type = 'button';
+
+                dot.setAttribute(
+                    'aria-label',
+                    `Show image ${index + 1}`
+                );
+
+                dot.addEventListener('click', () => {
+
+                    showImage(index);
+
+                    startRotation();
+
+                });
+
+                dotsContainer.appendChild(dot);
+
+            });
+
+
+            // Hide controls if only one image is available
+
+            if (images.length === 1) {
+
+                prevButton.hidden = true;
+                nextButton.hidden = true;
+                toggleButton.hidden = true;
+                dotsContainer.hidden = true;
+
+            }
+
+            showImage(0);
+
+            updateToggle();
+
+            startRotation();
+
+        }
+
+        initializeCarousel();
+
+    </script>
+
 </body>
 </html>
